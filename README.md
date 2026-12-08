@@ -5,6 +5,7 @@ Symbolika 앱 "오늘 브리핑 듣기" 1단계 실험용 mp3. 하루 1번 GitHu
 - 형식: 앵커 낭독형(한 목소리). 모델 `eleven_multilingual_v2`, 목소리 Jiyoung.
 - 범위: 오늘의 핵심 7개(`today.json`의 `must_read` 앞 7개, 앱의 "오늘의 핵심 N" 기본값과 같다).
 - 원고: 기사마다 제목, 한 줄 요약(dek), 왜 중요한가(so_what, dek와 거의 같으면 뺌). 여는 말과 맺는 말을 붙인다. LLM 없이 규칙으로만 다듬는다(`scripts/normalize.mjs`, 이름 읽기 사전 `scripts/pronunciations.json`). 인용된 SNS 원문은 읽지 않는다.
+- 영어 읽기: `scripts/pronunciations.json`의 `words`(회사·제품·사람·매체 이름, 대소문자 그대로) → `acronyms`(단어처럼 읽는 약어 NATO 나토, 뜻으로 읽는 약어 WSJ 월스트리트저널) → `common`(일반 영어 단어, 대소문자 무시, loss 손실·day-0 출시 당일) 순서로 바꾼다. 사전에 없는 대문자 약어와 글자+숫자 코드는 한 글자씩(GPU 지피유, H100 에이치100), 숫자 뒤 단위는 한국어로(16GB 16기가바이트, Q3 3분기). 바꾼 말 뒤 조사는 받침에 맞춰 고친다(WSJ는 → 월스트리트저널은). 사전에 없는 영어 이름은 그대로 두어 음성 엔진이 읽는다. 새 이름은 사전에 한 줄씩 더한다.
 
 ## 앱이 읽을 주소
 
@@ -43,6 +44,8 @@ Symbolika 앱 "오늘 브리핑 듣기" 1단계 실험용 mp3. 하루 1번 GitHu
 ## 로컬 시험
 
 ```sh
+# 원고 다듬기 규칙 시험
+node --test
 # 원고만 보기(비용 없음, 피드 1번 받음)
 node scripts/build-briefing.mjs --site /tmp/site --dry-run
 # 저장해 둔 피드 파일과 가짜 mp3로 전체 흐름 시험(ElevenLabs 호출 없음)
