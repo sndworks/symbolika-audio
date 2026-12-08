@@ -1,0 +1,70 @@
+name: 오늘 브리핑 mp3
+
+on:
+  schedule:
+    # 매일 07:10 KST(22:10 UTC). 피드 brief_date는 KST 자정에 바뀌고 20분마다 다시 만들어지므로,
+    # 밤사이(미국 낮) 소식이 반영된 아침 피드로 만든다. GitHub 예약 실행은 몇 분~수십 분 늦을 수 있다.
+    - cron: "10 22 * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "오늘 것이 이미 있어도 다시 만들기(하루 글자 상한 안에서만)"
+        type: boolean
+        default: false
+      dry_run:
+        description: "원고만 만들고 음성은 만들지 않기(비용 없음)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: briefing
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: 지금 공개된 파일 가져오기(gh-pages)
+        run: |
+          mkdir -p site
+          if git ls-remote --exit-code --heads origin gh-pages >/dev/null; then
+            git fetch --depth=1 origin gh-pages
+            git archive FETCH_HEAD | tar -x -C site
+          fi
+          cp -R site-template/. site/
+
+      - name: 원고·mp3 만들기
+        id: build
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          FORCE: ${{ inputs.force && 'true' || 'false' }}
+          DRY_RUN: ${{ inputs.dry_run && 'true' || 'false' }}
+          MAX_CHARS_PER_DAY: "3000"
+        run: node scripts/build-briefing.mjs --site site
+
+      - name: 공개(gh-pages를 커밋 하나로 덮어쓰기, mp3가 이력에 쌓이지 않게)
+        if: steps.build.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BRIEFING_ID: ${{ steps.build.outputs.briefing_id }}
+        run: |
+          pub="$(mktemp -d)"
+          cp -R site/. "$pub/"
+          cd "$pub"
+          git init -q -b gh-pages
+          git add -A
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -q -m "briefing ${BRIEFING_ID}"
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" gh-pages
+          echo "공개함: ${BRIEFING_ID}"
+          ls -la briefing
