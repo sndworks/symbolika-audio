@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>심볼리카 오늘 브리핑</title>
+<meta name="robots" content="noindex">
+<style>
+  :root { --bg: #fff; --fg: #1a1a1a; --muted: #666; --line: #e5e5e5; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #111; --fg: #eee; --muted: #999; --line: #333; } }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; word-break: keep-all; overflow-wrap: anywhere; }
+  main { max-width: 640px; margin: 0 auto; padding: 24px 16px 48px; }
+  h1 { font-size: 1.3rem; margin: 0 0 4px; }
+  .muted { color: var(--muted); font-size: .9rem; }
+  audio { width: 100%; margin: 16px 0; }
+  ol { padding-left: 1.4em; }
+  li { margin: 6px 0; }
+  button.t { font: inherit; color: var(--muted); background: none; border: 0; padding: 0 6px 0 0; cursor: pointer; }
+  details { margin-top: 24px; border-top: 1px solid var(--line); padding-top: 12px; }
+  pre { white-space: pre-wrap; font: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <h1>심볼리카 오늘 브리핑</h1>
+  <div class="muted" id="meta">불러오는 중…</div>
+  <audio id="player" controls preload="none"></audio>
+  <ol id="items"></ol>
+  <p class="muted">AI 음성으로 읽어 드립니다. 실험용 페이지입니다. 앱은 <code>briefing/latest.json</code>을 읽습니다.</p>
+  <details><summary>원고</summary><pre id="script"></pre></details>
+</main>
+<script>
+(async () => {
+  const meta = document.getElementById("meta");
+  try {
+    const r = await fetch("briefing/latest.json", { cache: "no-store" });
+    if (!r.ok) throw new Error(r.status);
+    const b = await r.json();
+    const p = document.getElementById("player");
+    p.src = b.audio_url;
+    const mmss = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
+    meta.textContent = `${b.brief_date} · ${mmss(b.duration_seconds)} · ${b.items.length}건`;
+    const ol = document.getElementById("items");
+    for (const it of b.items) {
+      const li = document.createElement("li");
+      const t = document.createElement("button");
+      t.className = "t"; t.textContent = mmss(it.start_seconds);
+      t.onclick = () => { p.currentTime = it.start_seconds; p.play(); };
+      const a = document.createElement("a");
+      a.href = it.url; a.textContent = it.headline;
+      li.append(t, a); ol.append(li);
+    }
+    document.getElementById("script").textContent = b.script;
+  } catch (e) {
+    meta.textContent = "아직 브리핑이 없습니다.";
+  }
+})();
+</script>
+</body>
+</html>

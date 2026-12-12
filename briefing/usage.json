@@ -1,0 +1,25 @@
+{
+  "max_chars_per_day": 3000,
+  "days": {
+    "2026-12-08": {
+      "characters": 2344,
+      "runs": 2
+    },
+    "2026-12-09": {
+      "characters": 1125,
+      "runs": 1
+    },
+    "2026-12-10": {
+      "characters": 1210,
+      "runs": 1
+    },
+    "2026-12-11": {
+      "characters": 1235,
+      "runs": 1
+    },
+    "2026-12-12": {
+      "characters": 1259,
+      "runs": 1
+    }
+  }
+}

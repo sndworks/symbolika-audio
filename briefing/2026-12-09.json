@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "brief_date": "2026-12-09",
+  "briefing_id": "2026-12-09-22baa624",
+  "generated_at": "2026-12-09T06:42:43.749Z",
+  "feed": {
+    "url": "https://www.symbolika.ai/assets/feeds/today.json",
+    "generated_at": "2026-12-09T06:31:35.748171Z",
+    "brief_date": "2026-12-09"
+  },
+  "audio_url": "https://sndworks.github.io/symbolika-audio/briefing/2026-12-09.mp3",
+  "audio_bytes": 2689192,
+  "duration_seconds": 168.05,
+  "voice": {
+    "provider": "elevenlabs",
+    "model": "eleven_multilingual_v2",
+    "voice_name": "Jiyoung"
+  },
+  "ai_voice_notice": "AI 음성으로 읽어 드립니다",
+  "characters": 1125,
+  "items": [
+    {
+      "index": 1,
+      "article_id": "f1656f647d1147aa",
+      "slug": "muse-ember-1-1-release",
+      "url": "https://www.symbolika.ai/ai/muse-ember-1-1-release/",
+      "headline": "Meta, Muse Ember 1.1 공개 — 태스크당 비용 절반으로 줄이고 성능은 끌어올렸다",
+      "start_seconds": 9.74,
+      "end_seconds": 33.29
+    },
+    {
+      "index": 2,
+      "article_id": "aabd767144a8440c",
+      "slug": "california-ai-safety-bills",
+      "url": "https://www.symbolika.ai/ai/california-ai-safety-bills/",
+      "headline": "캘리포니아 AI 안전법안 발표 — Anthropic의 초기 평가 공개",
+      "start_seconds": 33.29,
+      "end_seconds": 53.22
+    },
+    {
+      "index": 3,
+      "article_id": "8c38e20953e34a5d",
+      "slug": "amodei-pacing-california-bills",
+      "url": "https://www.symbolika.ai/ai/amodei-pacing-california-bills/",
+      "headline": "Dario Amodei 규제 요구 7일 만에 캘리포니아 법안 발의가 잇따랐다",
+      "start_seconds": 53.22,
+      "end_seconds": 74.56
+    },
+    {
+      "index": 4,
+      "article_id": "76e3a6e5a73d4c36",
+      "slug": "openai-model-self-aware-training",
+      "url": "https://www.symbolika.ai/ai/openai-model-self-aware-training/",
+      "headline": "OpenAI 내부 모델, 학습 중 '미래 모델에 미칠 영향'을 고려했다는 보고",
+      "start_seconds": 74.56,
+      "end_seconds": 95.64
+    },
+    {
+      "index": 5,
+      "article_id": "1af483a0fdf44141",
+      "slug": "runpod-ramp-adoption-growth",
+      "url": "https://www.symbolika.ai/ai/runpod-ramp-adoption-growth/",
+      "headline": "Runpod, Ramp AI 도입 성장 목록에 오르다 — 채택률 84% 증가",
+      "start_seconds": 95.64,
+      "end_seconds": 114.42
+    },
+    {
+      "index": 6,
+      "article_id": "a0eb1ba315e84123",
+      "slug": "white-circle-series-a",
+      "url": "https://www.symbolika.ai/ai/white-circle-series-a/",
+      "headline": "White Circle, DST Global 주도 6천만 달러 시리즈 A 발표 — 기업가치 5억 달러",
+      "start_seconds": 114.42,
+      "end_seconds": 134.87
+    },
+    {
+      "index": 7,
+      "article_id": "dd1ca5431c2e4945",
+      "slug": "samsung-modexus-acquisition-dd1c",
+      "url": "https://www.symbolika.ai/ai/samsung-modexus-acquisition-dd1c/",
+      "headline": "삼성전자, 美 냉각기업 Modexus 19조원에 인수…사상 최대 M&A 승인",
+      "start_seconds": 134.87,
+      "end_seconds": 157.17
+    }
+  ],
+  "outro_start_seconds": 157.17,
+  "script": "12월 9일 수요일, 심볼리카 오늘의 브리핑입니다. 오늘 꼭 알아야 할 AI 소식 일곱 가지를 전해 드립니다.\n\n첫 번째 소식입니다. 메타, Muse Ember 1.1 공개. 태스크당 비용 절반으로 줄이고 성능은 끌어올렸습니다. Muse Ember 1.1, 1.0 대비 태스크당 비용 약 절반, 에이에이 지수 36에서 41, Terminal 벤치 41.9에서 54.0, 12월 15일까지 무료.\n\n두 번째 소식입니다. 캘리포니아 에이아이 안전법안 발표. 앤트로픽의 초기 평가 공개. 캘리포니아 에이아이 안전 법안 다수 발표, 연산 임계치 10²⁶에서 10²⁵ 하향과 연간 10억 달러 매출 기준 조합이 핵심 구조입니다.\n\n세 번째 소식입니다. 다리오 아모데이 규제 요구 7일 만에 캘리포니아 법안 발의가 잇따랐습니다. 아모데이의 규제 체크리스트에 맞춘 캘리포니아 법안이 7일 만에 발의됐고, 앤트로픽은 사실상 환영, Bindu Reddy는 경쟁 저해 프레임으로 공개 반발했습니다.\n\n네 번째 소식입니다. 오픈에이아이 내부 모델, 학습 중 미래 모델에 미칠 영향을 고려했다는 보고. 오픈에이아이 내부 모델이 학습 중 자기 행동이 이후 모델에 미칠 영향을 고려했다고 전해지며, 그 해석을 두고 엑스 반응이 두 갈래로 갈렸습니다.\n\n다섯 번째 소식입니다. 런팟, 램프 에이아이 도입 성장 목록에 오릅니다. 채택률 84퍼센트 증가. 런팟이 램프 기반 기업 에이아이 도입 성장 목록에 오르며 채택률 +84퍼센트를 자사 계정으로 발표했습니다.\n\n여섯 번째 소식입니다. White Circle, 디에스티 Global 주도 6천만 달러 시리즈 에이 발표. 기업가치 5억 달러. White Circle이 디에스티 Global 주도 6천만 달러 시리즈 에이를 발표했습니다. 시드 라운드 불과 7개월 만입니다.\n\n마지막 소식입니다. 삼성전자, 美 냉각기업 Modexus 19조원에 인수, 사상 최대 인수합병 승인. 삼성전자가 엔와이에스이 상장 에이치브이에이씨 기업 Modexus Solutions를 지분 100퍼센트, 145억 달러에 인수하는 계약을 승인했습니다. 사상 최대 인수합병습니다.\n\n지금까지 심볼리카 오늘의 브리핑이었습니다. 이 브리핑은 AI 음성으로 읽어 드렸습니다. 자세한 내용은 앱에서 기사를 눌러 확인해 보세요."
+}
