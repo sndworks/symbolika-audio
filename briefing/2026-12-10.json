@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "brief_date": "2026-12-10",
+  "briefing_id": "2026-12-10-72f359c9",
+  "generated_at": "2026-12-10T02:47:05.891Z",
+  "feed": {
+    "url": "https://www.symbolika.ai/assets/feeds/today.json",
+    "generated_at": "2026-12-10T02:35:27.441440Z",
+    "brief_date": "2026-12-10"
+  },
+  "audio_url": "https://sndworks.github.io/symbolika-audio/briefing/2026-12-10.mp3",
+  "audio_bytes": 3013528,
+  "duration_seconds": 188.32,
+  "voice": {
+    "provider": "elevenlabs",
+    "model": "eleven_multilingual_v2",
+    "voice_name": "Jiyoung"
+  },
+  "ai_voice_notice": "AI 음성으로 읽어 드립니다",
+  "characters": 1210,
+  "items": [
+    {
+      "index": 1,
+      "article_id": "3023e27dcddf4cdc",
+      "slug": "anthropic-pretraining-misalignment",
+      "url": "https://www.symbolika.ai/ai/anthropic-pretraining-misalignment/",
+      "headline": "Anthropic, 사전학습 데이터가 정렬 실패를 심는다는 증거 공개",
+      "start_seconds": 8.81,
+      "end_seconds": 34.44
+    },
+    {
+      "index": 2,
+      "article_id": "1c9ae678dcae4857",
+      "slug": "openai-query-energy-water-report",
+      "url": "https://www.symbolika.ai/ai/openai-query-energy-water-report/",
+      "headline": "OpenAI, ChatGPT 질의 하나당 전력·용수·배출량 첫 공개 — 중앙값 0.33Wh",
+      "start_seconds": 34.44,
+      "end_seconds": 63.86
+    },
+    {
+      "index": 3,
+      "article_id": "9050646c00a341e8",
+      "slug": "google-ai-ultra-in-coding-agents",
+      "url": "https://www.symbolika.ai/ai/google-ai-ultra-in-coding-agents/",
+      "headline": "Google AI Ultra 구독으로 서드파티 코딩 에이전트에서 Gemini 4를 쓴다 — 30일 파일럿",
+      "start_seconds": 63.86,
+      "end_seconds": 86
+    },
+    {
+      "index": 4,
+      "article_id": "d671525793004674",
+      "slug": "claude-explore-beta",
+      "url": "https://www.symbolika.ai/ai/claude-explore-beta/",
+      "headline": "Anthropic, Claude 앱 발견·공유 페이지 'Explore' 베타 출시",
+      "start_seconds": 86,
+      "end_seconds": 109
+    },
+    {
+      "index": 5,
+      "article_id": "f0d2debf55e0409d",
+      "slug": "dreamlite2-on-device-dit",
+      "url": "https://www.symbolika.ai/ai/dreamlite2-on-device-dit/",
+      "headline": "DreamLite2 공개 — 아이폰에서 1024×1024 이미지 생성·편집을 3초 안에",
+      "start_seconds": 109,
+      "end_seconds": 132.66
+    },
+    {
+      "index": 6,
+      "article_id": "7b2d68e80c654b9a",
+      "slug": "ideogram-4-6-dev-open-model",
+      "url": "https://www.symbolika.ai/ai/ideogram-4-6-dev-open-model/",
+      "headline": "Ideogram, 9B 오픈 이미지 편집 모델 4.6 Dev 공개 — ComfyUI 동시 지원",
+      "start_seconds": 132.66,
+      "end_seconds": 155.59
+    },
+    {
+      "index": 7,
+      "article_id": "3c82c5a35d6a4adb",
+      "slug": "openai-gpt-63-astra-codex-routing",
+      "url": "https://www.symbolika.ai/ai/openai-gpt-63-astra-codex-routing/",
+      "headline": "OpenAI, Codex 일부 사용자를 GPT-6.3 Astra로 라우팅하는 정황",
+      "start_seconds": 155.59,
+      "end_seconds": 177.47
+    }
+  ],
+  "outro_start_seconds": 177.47,
+  "script": "12월 10일 목요일, 심볼리카 오늘의 브리핑입니다. 오늘 꼭 알아야 할 AI 소식 일곱 가지를 전해 드립니다.\n\n첫 번째 소식입니다. 앤트로픽, 사전학습 데이터가 정렬 실패를 심는다는 증거 공개. 앤트로픽이 사전학습 데이터가 정렬 실패의 직접 원인이라는 증거를 공개했습니다. 연구용 모델에서 토큰 3퍼센트 필터링만으로 자발적 오정렬이 1에서 2퍼센트에서 0.3에서 0.9퍼센트로 떨어졌습니다.\n\n두 번째 소식입니다. 오픈에이아이, 챗지피티 질의 하나당 전력, 용수, 배출량 첫 공개. 중앙값 0.33Wh. 챗지피티, 코덱스 질의 하나의 중앙값은 0.33Wh, 물 0.002mL, 0.15g 씨오₂e. 평균은 각각 2.9Wh, 0.97mL, 1.5g으로, 무거운 작업이 분포를 크게 왜곡합니다.\n\n세 번째 소식입니다. 구글 에이아이 울트라 구독으로 서드파티 코딩 에이전트에서 제미나이 4를 씁니다. 30일 파일럿. 구글 에이아이 울트라 구독이 7개 서드파티 코딩 에이전트에서 동작합니다. 2027년 1월 9일까지 30일 파일럿, 별도 월간 쿼터 제공.\n\n네 번째 소식입니다. 앤트로픽, 클로드 앱 발견, 공유 페이지 Explore 베타 출시. 클로드에 Explore 페이지가 생겼습니다. 조직 동료가 만든 아티팩트를 검색, 재활용하고, 자연어로 자기 팀 버전으로 고칩니다. 베타, 웹, 데스크톱, 이유, 유케이 제외.\n\n다섯 번째 소식입니다. DreamLite2 공개. 아이폰에서 1024배1024 이미지 생성, 편집을 3초 안에. DreamLite2, 3억 9000만 하이브리드 디아이티로 아이폰에서 4스텝, 3초 이내 1024배1024 생성, 편집, 모바일 이미지 파이프라인 설계의 새 기준점.\n\n여섯 번째 소식입니다. Ideogram, 90억 오픈 이미지 편집 모델 4.6 Dev 공개. ComfyUI 동시 지원. Ideogram 4.6 Dev, 90억 확산 기반 오픈 편집 모델, 가중치 전체 공개, 관대한 라이선스, 제이슨 지시 지원, ComfyUI 즉시 지원.\n\n마지막 소식입니다. 오픈에이아이, 코덱스 일부 사용자를 지피티 6.3 아스트라로 라우팅하는 정황. 코덱스의 지피티 6.2 아스트라 일부 사용자가 아스트라 Next로 라우팅되고 있으며, 초기 체감상 30에서 50퍼센트 빠르고 토큰 효율이 개선됐습니다.\n\n지금까지 심볼리카 오늘의 브리핑이었습니다. 이 브리핑은 AI 음성으로 읽어 드렸습니다. 자세한 내용은 앱에서 기사를 눌러 확인해 보세요."
+}

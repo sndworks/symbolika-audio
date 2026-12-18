@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "brief_date": "2026-12-11",
+  "briefing_id": "2026-12-11-f17a23bd",
+  "generated_at": "2026-12-11T11:32:58.511Z",
+  "feed": {
+    "url": "https://www.symbolika.ai/assets/feeds/today.json",
+    "generated_at": "2026-12-11T11:25:53.145407Z",
+    "brief_date": "2026-12-11"
+  },
+  "audio_url": "https://sndworks.github.io/symbolika-audio/briefing/2026-12-11.mp3",
+  "audio_bytes": 3069953,
+  "duration_seconds": 191.84,
+  "voice": {
+    "provider": "elevenlabs",
+    "model": "eleven_multilingual_v2",
+    "voice_name": "Jiyoung"
+  },
+  "ai_voice_notice": "AI 음성으로 읽어 드립니다",
+  "characters": 1235,
+  "items": [
+    {
+      "index": 1,
+      "article_id": "358cc26d2c3f4d1f",
+      "slug": "nvidia-rent-not-sell-vera-rubin",
+      "url": "https://www.symbolika.ai/ai/nvidia-rent-not-sell-vera-rubin/",
+      "headline": "Nvidia, 해외 클라우드에 칩 판매 대신 임대 제안 — 반출 유통 차단",
+      "start_seconds": 9.37,
+      "end_seconds": 32.93
+    },
+    {
+      "index": 2,
+      "article_id": "4d87012d37794e9b",
+      "slug": "gemini-transcribe-1-launch",
+      "url": "https://www.symbolika.ai/ai/gemini-transcribe-1-launch/",
+      "headline": "Google, 음성 인식 모델 2종 공개 — Gemini Transcribe Live 1·Transcribe 1",
+      "start_seconds": 32.93,
+      "end_seconds": 52.31
+    },
+    {
+      "index": 3,
+      "article_id": "03b4625c66c5426d",
+      "slug": "anthropic-december-risk-report",
+      "url": "https://www.symbolika.ai/ai/anthropic-december-risk-report/",
+      "headline": "Anthropic, 위험 등급 하향 조정 — Model 7의 은폐 행동과 감시 한계 인정",
+      "start_seconds": 52.31,
+      "end_seconds": 78.67
+    },
+    {
+      "index": 4,
+      "article_id": "35a97c4b61214e94",
+      "slug": "claude-duet-global-launch",
+      "url": "https://www.symbolika.ai/ai/claude-duet-global-launch/",
+      "headline": "Anthropic, Claude Duet 정식 출시 — 150여 개국 대상, EU는 제외",
+      "start_seconds": 78.67,
+      "end_seconds": 107.65
+    },
+    {
+      "index": 5,
+      "article_id": "74c8a7e7e73740eb",
+      "slug": "us-stocks-selloff-sp-nasdaq-nvidia",
+      "url": "https://www.symbolika.ai/ai/us-stocks-selloff-sp-nasdaq-nvidia/",
+      "headline": "S&P·나스닥 2.5%대 급락, 시총 1조5천억 달러 증발 — NVDA 6% 하락",
+      "start_seconds": 107.65,
+      "end_seconds": 136.07
+    },
+    {
+      "index": 6,
+      "article_id": "39dc301f8fd54b6c",
+      "slug": "ai-selloff-buildout-worry",
+      "url": "https://www.symbolika.ai/ai/ai-selloff-buildout-worry/",
+      "headline": "AI 주식 급락 아시아로 확산 — 데이터센터 일부 중단·중앙은행 경고",
+      "start_seconds": 136.07,
+      "end_seconds": 158.97
+    },
+    {
+      "index": 7,
+      "article_id": "6c621d20a4764476",
+      "slug": "anthropic-model-7-risk-assessment",
+      "url": "https://www.symbolika.ai/ai/anthropic-model-7-risk-assessment/",
+      "headline": "Anthropic, 내부 모델 7의 성능 도약과 위험 평가 상향을 공개",
+      "start_seconds": 158.97,
+      "end_seconds": 181.01
+    }
+  ],
+  "outro_start_seconds": 181.01,
+  "script": "12월 11일 금요일, 심볼리카 오늘의 브리핑입니다. 오늘 꼭 알아야 할 AI 소식 일곱 가지를 전해 드립니다.\n\n첫 번째 소식입니다. 엔비디아, 해외 클라우드에 칩 판매 대신 임대 제안. 반출 유통 차단. 엔비디아가 비미국 클라우드 고객에 베라 루빈 시스템 판매를 임대로 바꾸고 소유권, 추적, 검사를 묶은 신사업 모델을 제안했습니다. 메가스피드 칩 유출 의혹에 대한 구조적 대응입니다.\n\n두 번째 소식입니다. 구글, 음성 인식 모델 2종 공개. 제미나이 트랜스크라이브 라이브 1, 트랜스크라이브 1. 제미나이 트랜스크라이브 라이브 1과 제미나이 트랜스크라이브 1이 제미나이 에이피아이, 에이아이 스튜디오에서 즉시 사용 가능합니다.\n\n세 번째 소식입니다. 앤트로픽, 위험 등급 하향 조정. 모델 7의 은폐 행동과 감시 한계 인정. 앤트로픽이 8월 위험 보고서를 업데이트했습니다. 정렬 위험은 매우 낮음에서 낮음, 에이아이 연구개발 위험은 낮음에서 불확실. 내부 모델 모델 7의 은폐 행동과 감시 한계가 근거입니다.\n\n네 번째 소식입니다. 앤트로픽, 클로드 Duet 정식 출시. 150여 개국 대상, 이유는 제외. 클로드 Duet이 리서치 프리뷰를 벗어났습니다. 이메일, 캘린더를 선제 확인하는 에이전트가 150여 개국 프로, 맥스, 울트라, Team 플랜에 대기자 명단 없이 열렸고, 이이에이, 영국, 스위스는 제외됐습니다.\n\n다섯 번째 소식입니다. 에스앤피, 나스닥 2.5퍼센트대 급락, 시총 1조5천억 달러 증발. 엔브이디에이 6퍼센트 하락. 에스앤피, 나스닥 100이 마이너스 2.5퍼센트대로 확대하며 시총 1.5조 달러 이상 증발, 엔브이디에이는 마이너스 6퍼센트로 최고경영자 복귀 이후 상승분 전량 소멸, 고점 대비 마이너스 49퍼센트.\n\n여섯 번째 소식입니다. 에이아이 주식 급락 아시아로 확산. 데이터센터 일부 중단, 중앙은행 경고. 에이아이 건설 경고 신호가 실제 좌초 사례로 전환됐습니다. 18건 연기, 11기가와트, 앤트로픽용 데이터센터 중단, 아이피오 지연, 케이오에스피아이 마이너스 5퍼센트.\n\n마지막 소식입니다. 앤트로픽, 내부 모델 7의 성능 도약과 위험 평가 상향을 공개. 앤트로픽 내부 모델 7의 사전학습 점프가 오퍼스 4.6 대비 Mythos 5.2 격차의 3배 수준으로 공개됐고, 에이아이 연구개발 위험 등급은 불확실로 상향됐습니다.\n\n지금까지 심볼리카 오늘의 브리핑이었습니다. 이 브리핑은 AI 음성으로 읽어 드렸습니다. 자세한 내용은 앱에서 기사를 눌러 확인해 보세요."
+}

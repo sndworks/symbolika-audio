@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "brief_date": "2026-12-17",
+  "briefing_id": "2026-12-17-8e271f75",
+  "generated_at": "2026-12-16T22:13:38.802Z",
+  "feed": {
+    "url": "https://www.symbolika.ai/assets/feeds/today.json",
+    "generated_at": "2026-12-16T21:52:59.068122Z",
+    "brief_date": "2026-12-17"
+  },
+  "audio_url": "https://sndworks.github.io/symbolika-audio/briefing/2026-12-17.mp3",
+  "audio_bytes": 3074968,
+  "duration_seconds": 192.16,
+  "voice": {
+    "provider": "elevenlabs",
+    "model": "eleven_multilingual_v2",
+    "voice_name": "Jiyoung"
+  },
+  "ai_voice_notice": "AI 음성으로 읽어 드립니다",
+  "characters": 1249,
+  "items": [
+    {
+      "index": 1,
+      "article_id": "8f2976dd55b64f10",
+      "slug": "gemini-titanium-launch",
+      "url": "https://www.symbolika.ai/ai/gemini-titanium-launch/",
+      "headline": "Google, 사이버보안 전용 프론티어 모델 Gemini Titanium 공개 — Fairwind Beacon 티어로 배포",
+      "start_seconds": 8.6,
+      "end_seconds": 31.44
+    },
+    {
+      "index": 2,
+      "article_id": "371f5f1bfd924628",
+      "slug": "openai-spring-2027-ipo",
+      "url": "https://www.symbolika.ai/ai/openai-spring-2027-ipo/",
+      "headline": "OpenAI, 2027년 봄 상장 검토 — 목표 기업가치 1조 2500억 달러",
+      "start_seconds": 31.44,
+      "end_seconds": 52.12
+    },
+    {
+      "index": 3,
+      "article_id": "de1ed771af42449e",
+      "slug": "perplexity-hydra-1-flash-multi-agent-rl",
+      "url": "https://www.symbolika.ai/ai/perplexity-hydra-1-flash-multi-agent-rl/",
+      "headline": "Perplexity, 멀티에이전트 RL 모델 Hydra 1 Flash 공개",
+      "start_seconds": 52.12,
+      "end_seconds": 74.64
+    },
+    {
+      "index": 4,
+      "article_id": "8f7bbd55e8514a98",
+      "slug": "perplexity-guardian-1-decider",
+      "url": "https://www.symbolika.ai/ai/perplexity-guardian-1-decider/",
+      "headline": "Perplexity, 보안 감지 모델 Guardian 1 Decider 공개 — 100만 토큰당 $0.02",
+      "start_seconds": 74.64,
+      "end_seconds": 100.38
+    },
+    {
+      "index": 5,
+      "article_id": "87938eea91234e10",
+      "slug": "google-ftc-1b-coppa-settlement",
+      "url": "https://www.symbolika.ai/ai/google-ftc-1b-coppa-settlement/",
+      "headline": "Google, FTC에 10억 달러 합의 — 학교가 검색 AI를 끌 수 있게 되었다",
+      "start_seconds": 100.38,
+      "end_seconds": 128.27
+    },
+    {
+      "index": 6,
+      "article_id": "ff4f7eb01865443d",
+      "slug": "codex-auto-review-default",
+      "url": "https://www.symbolika.ai/ai/codex-auto-review-default/",
+      "headline": "OpenAI Codex 데스크톱 앱, 'Approve for me'를 기본값으로",
+      "start_seconds": 128.27,
+      "end_seconds": 152.58
+    },
+    {
+      "index": 7,
+      "article_id": "718a85f90b8f481a",
+      "slug": "gemini-mac-app-three-updates",
+      "url": "https://www.symbolika.ai/ai/gemini-mac-app-three-updates/",
+      "headline": "Gemini 맥 앱 업데이트 — 컴퓨터 사용 무료화, 애플 앱 연동, 파일 옆편집",
+      "start_seconds": 152.58,
+      "end_seconds": 180.05
+    }
+  ],
+  "outro_start_seconds": 180.05,
+  "script": "12월 17일 목요일, 심볼리카 오늘의 브리핑입니다. 오늘 꼭 알아야 할 AI 소식 일곱 가지를 전해 드립니다.\n\n첫 번째 소식입니다. 구글, 사이버보안 전용 프론티어 모델 제미나이 Titanium 공개. Fairwind Beacon 티어로 배포. 제미나이 Titanium이 취약점 발견, 패칭, 침투 테스트에서 소타를 기록했지만, 일반 에이피아이가 아닌 Fairwind Beacon 티어로만 배포됩니다.\n\n두 번째 소식입니다. 오픈에이아이, 2027년 봄 상장 검토. 목표 기업가치 1조 2500억 달러. 오픈에이아이 경영진이 2027년 봄 아이피오를 논의했고, 공시는 2월 말 가능성, 목표 기업가치 약 1조 2500억 달러.\n\n세 번째 소식입니다. 퍼플렉시티, 멀티에이전트 알엘 모델 Hydra 1 플래시 공개. 퍼플렉시티가 비동기 멀티에이전트 알엘로 훈련한 오픈 웨이트 연구 모델 Hydra 1 플래시를 공개했습니다. 가중치와 러스트 하네스까지 전부 열려 있습니다.\n\n네 번째 소식입니다. 퍼플렉시티, 보안 감지 모델 Guardian 1 Decider 공개. 100만 토큰당 0.02달러. Guardian 1 Decider, 로그, 에이전트 세션을 순전파 한 번으로 검사하는 결정 모델, SecDetect 에이유피알씨 0.923, 100만 토큰당 0.02달러.\n\n다섯 번째 소식입니다. 구글, 미국 연방거래위원회에 10억 달러 합의. 학교가 검색 에이아이를 끌 수 있게 되었습니다. 구글이 미국 연방거래위원회와 10억 달러에 합의하면서 입장을 뒤집었습니다. 케이 12 학교와 학부모가 에이아이 Overviews, 에이아이 모드, Lens 없는 구글 검색을 선택할 수 있게 됩니다.\n\n여섯 번째 소식입니다. 오픈에이아이 코덱스 데스크톱 앱, Approve for me를 기본값으로. 코덱스 데스크톱 앱 기본 승인 모드가 Approve for me로 바뀌었습니다. 별도 에이아이 리뷰어가 요청, 정책 적합성을 검사하고, 검토는 챗지피티 사용량 한도에서 제외됩니다.\n\n마지막 소식입니다. 제미나이 맥 앱 업데이트. 컴퓨터 사용 무료화, 애플 앱 연동, 파일 옆편집. 맥오에스용 제미나이 앱에 컴퓨터 사용 무료화, 애플 Mail, Notes, Reminders, Calendar, Messages 연동, 채팅 옆 탭 기반 파일 편집이 추가됐습니다. 전부 무료, 한국은 컴퓨터 사용 지원 대상.\n\n지금까지 심볼리카 오늘의 브리핑이었습니다. 이 브리핑은 AI 음성으로 읽어 드렸습니다. 자세한 내용은 앱에서 기사를 눌러 확인해 보세요."
+}
