@@ -1,0 +1,104 @@
+{
+  "briefings": [
+    {
+      "brief_date": "2026-12-26",
+      "briefing_id": "2026-12-26-79e4fbbe",
+      "audio_url": "https://sndworks.github.io/symbolika-audio/briefing/2026-12-26.mp3",
+      "json_url": "https://sndworks.github.io/symbolika-audio/briefing/2026-12-26.json",
+      "duration_seconds": 167.5
+    },
+    {
+      "brief_date": "2026-12-25",
+      "briefing_id": "2026-12-25-c1f36fee",
+      "audio_url": "https://sndworks.github.io/symbolika-audio/briefing/2026-12-25.mp3",
+      "json_url": "https://sndworks.github.io/symbolika-audio/briefing/2026-12-25.json",
+      "duration_seconds": 185.84
+    },
+    {
+      "brief_date": "2026-12-24",
+      "briefing_id": "2026-12-24-9006a9fe",
+      "audio_url": "https://sndworks.github.io/symbolika-audio/briefing/2026-12-24.mp3",
+      "json_url": "https://sndworks.github.io/symbolika-audio/briefing/2026-12-24.json",
+      "duration_seconds": 172.62
+    },
+    {
+      "brief_date": "2026-12-23",
+      "briefing_id": "2026-12-23-220b7da3",
+      "audio_url": "https://sndworks.github.io/symbolika-audio/briefing/2026-12-23.mp3",
+      "json_url": "https://sndworks.github.io/symbolika-audio/briefing/2026-12-23.json",
+      "duration_seconds": 200.44
+    },
+    {
+      "brief_date": "2026-12-22",
+      "briefing_id": "2026-12-22-a1415094",
+      "audio_url": "https://sndworks.github.io/symbolika-audio/briefing/2026-12-22.mp3",
+      "json_url": "https://sndworks.github.io/symbolika-audio/briefing/2026-12-22.json",
+      "duration_seconds": 199.08
+    },
+    {
+      "brief_date": "2026-12-21",
+      "briefing_id": "2026-12-21-02a0fcbd",
+      "audio_url": "https://sndworks.github.io/symbolika-audio/briefing/2026-12-21.mp3",
+      "json_url": "https://sndworks.github.io/symbolika-audio/briefing/2026-12-21.json",
+      "duration_seconds": 172.02
+    },
+    {
+      "brief_date": "2026-12-20",
+      "briefing_id": "2026-12-20-78a12f65",
+      "audio_url": "https://sndworks.github.io/symbolika-audio/briefing/2026-12-20.mp3",
+      "json_url": "https://sndworks.github.io/symbolika-audio/briefing/2026-12-20.json",
+      "duration_seconds": 185.1
+    },
+    {
+      "brief_date": "2026-12-19",
+      "briefing_id": "2026-12-19-7837179c",
+      "audio_url": "https://sndworks.github.io/symbolika-audio/briefing/2026-12-19.mp3",
+      "json_url": "https://sndworks.github.io/symbolika-audio/briefing/2026-12-19.json",
+      "duration_seconds": 202.74
+    },
+    {
+      "brief_date": "2026-12-18",
+      "briefing_id": "2026-12-18-492e1e8f",
+      "audio_url": "https://sndworks.github.io/symbolika-audio/briefing/2026-12-18.mp3",
+      "json_url": "https://sndworks.github.io/symbolika-audio/briefing/2026-12-18.json",
+      "duration_seconds": 194.66
+    },
+    {
+      "brief_date": "2026-12-17",
+      "briefing_id": "2026-12-17-8e271f75",
+      "audio_url": "https://sndworks.github.io/symbolika-audio/briefing/2026-12-17.mp3",
+      "json_url": "https://sndworks.github.io/symbolika-audio/briefing/2026-12-17.json",
+      "duration_seconds": 192.16
+    },
+    {
+      "brief_date": "2026-12-16",
+      "briefing_id": "2026-12-16-27732f4c",
+      "audio_url": "https://sndworks.github.io/symbolika-audio/briefing/2026-12-16.mp3",
+      "json_url": "https://sndworks.github.io/symbolika-audio/briefing/2026-12-16.json",
+      "duration_seconds": 189.41
+    },
+    {
+      "brief_date": "2026-12-15",
+      "briefing_id": "2026-12-15-38daf0a0",
+      "audio_url": "https://sndworks.github.io/symbolika-audio/briefing/2026-12-15.mp3",
+      "json_url": "https://sndworks.github.io/symbolika-audio/briefing/2026-12-15.json",
+      "duration_seconds": 202.97
+    },
+    {
+      "brief_date": "2026-12-14",
+      "briefing_id": "2026-12-14-5ac0fabf",
+      "audio_url": "https://sndworks.github.io/symbolika-audio/briefing/2026-12-14.mp3",
+      "json_url": "https://sndworks.github.io/symbolika-audio/briefing/2026-12-14.json",
+      "duration_seconds": 199.26
+    },
+    {
+      "brief_date": "2026-12-13",
+      "briefing_id": "2026-12-13-79e28c0f",
+      "audio_url": "https://sndworks.github.io/symbolika-audio/briefing/2026-12-13.mp3",
+      "json_url": "https://sndworks.github.io/symbolika-audio/briefing/2026-12-13.json",
+      "duration_seconds": 170.79
+    }
+  ],
+  "updated_at": "2026-12-25T22:13:11.647Z",
+  "latest_url": "https://sndworks.github.io/symbolika-audio/briefing/latest.json"
+}

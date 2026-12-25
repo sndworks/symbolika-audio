@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "brief_date": "2026-12-24",
+  "briefing_id": "2026-12-24-9006a9fe",
+  "generated_at": "2026-12-23T22:13:10.149Z",
+  "feed": {
+    "url": "https://www.symbolika.ai/assets/feeds/today.json",
+    "generated_at": "2026-12-23T21:47:16.727803Z",
+    "brief_date": "2026-12-24"
+  },
+  "audio_url": "https://sndworks.github.io/symbolika-audio/briefing/2026-12-24.mp3",
+  "audio_bytes": 2762335,
+  "duration_seconds": 172.62,
+  "voice": {
+    "provider": "elevenlabs",
+    "model": "eleven_multilingual_v2",
+    "voice_name": "Jiyoung"
+  },
+  "ai_voice_notice": "AI 음성으로 읽어 드립니다",
+  "characters": 1098,
+  "items": [
+    {
+      "index": 1,
+      "article_id": "5ff4c5055ae240ea",
+      "slug": "zhipu-glm-5-4-looped-weights-released",
+      "url": "https://www.symbolika.ai/ai/zhipu-glm-5-4-looped-weights-released/",
+      "headline": "Zhipu GLM 5.4 루프 모델 가중치 공개",
+      "start_seconds": 8.74,
+      "end_seconds": 28.34
+    },
+    {
+      "index": 2,
+      "article_id": "716e8f5267134c05",
+      "slug": "new-era-energy-180mw-ai-data-center-lease",
+      "url": "https://www.symbolika.ai/ai/new-era-energy-180mw-ai-data-center-lease/",
+      "headline": "New Era Energy, 180MW AI 데이터센터 15년 임대 계약 체결",
+      "start_seconds": 28.34,
+      "end_seconds": 52.41
+    },
+    {
+      "index": 3,
+      "article_id": "2bf5cc62b9584df1",
+      "slug": "nvidia-ai-investment-spree-2026",
+      "url": "https://www.symbolika.ai/ai/nvidia-ai-investment-spree-2026/",
+      "headline": "Nvidia, 2026년 AI 기업에 700억 달러 넘게 투자…‘AI의 중앙은행’이라는 별명",
+      "start_seconds": 52.41,
+      "end_seconds": 77.72
+    },
+    {
+      "index": 4,
+      "article_id": "ae755c8cba30454e",
+      "slug": "han-river-ai-drone-rescue-pungdeong",
+      "url": "https://www.symbolika.ai/ai/han-river-ai-drone-rescue-pungdeong/",
+      "headline": "한강 AI 구조 ‘풍덩’ 시연…감지부터 구명튜브 투하까지 사전 테스트 약 2분",
+      "start_seconds": 77.72,
+      "end_seconds": 101.53
+    },
+    {
+      "index": 5,
+      "article_id": "ac2908e9aa0748c8",
+      "slug": "trump-ai-chip-export-curbs-trade-war-warning",
+      "url": "https://www.symbolika.ai/ai/trump-ai-chip-export-curbs-trade-war-warning/",
+      "headline": "트럼프, 반도체 수출 통제 법안에 ‘대규모 무역전쟁’ 경고",
+      "start_seconds": 101.53,
+      "end_seconds": 118.51
+    },
+    {
+      "index": 6,
+      "article_id": "c0d1a1ac41a74d50",
+      "slug": "panthesia-amd-cxl-memory",
+      "url": "https://www.symbolika.ai/ai/panthesia-amd-cxl-memory/",
+      "headline": "파네시아, AMD와 손잡고 CXL 메모리 확장 시장 공략",
+      "start_seconds": 118.51,
+      "end_seconds": 140.18
+    },
+    {
+      "index": 7,
+      "article_id": "412a19ebb84d4a58",
+      "slug": "a16z-nudify-apps-investment",
+      "url": "https://www.symbolika.ai/ai/a16z-nudify-apps-investment/",
+      "headline": "a16z 포트폴리오에 '누디파이' 앱과 성인 챗봇 투자 확인",
+      "start_seconds": 140.18,
+      "end_seconds": 161.04
+    }
+  ],
+  "outro_start_seconds": 161.04,
+  "script": "12월 24일 목요일, 심볼리카 오늘의 브리핑입니다. 오늘 꼭 알아야 할 AI 소식 일곱 가지를 전해 드립니다.\n\n첫 번째 소식입니다. 즈푸 지엘엠 5.4 루프 모델 가중치 공개. 즈푸 지엘엠 5.4의 비에프16 가중치가 허깅페이스에 공개됐습니다. 출시 직후 평가는 낮았지만, 실험 가능한 루프형 모델 샘플이 하나 더 생겼습니다.\n\n두 번째 소식입니다. New Era Energy, 180메가와트 에이아이 데이터센터 15년 임대 계약 체결. New Era Energy 앤드 Digital이 텍사스 180메가와트를 익명 에이아이 기업에 15년 triple net 임대하며, 초기 임기 기준 약 52억 달러 수익을 추산했습니다.\n\n세 번째 소식입니다. 엔비디아, 2026년 에이아이 기업에 700억 달러 넘게 투자, 에이아이의 중앙은행이라는 별명. 엔비디아의 2026년 투자는 라운드 참여 148건과 공시상 지분 매입 580억 달러로 나타나며, 에이아이 인프라 자금 조달이 칩 판매와 한 몸으로 얽혀 있습니다.\n\n네 번째 소식입니다. 한강 에이아이 구조 풍덩 시연, 감지부터 구명튜브 투하까지 사전 테스트 약 2분. 풍덩은 음원 센서, 엔피유 추론 서버, 드론, 119 연계를 한 흐름으로 묶었고, 사전 시나리오에서 감지부터 구명튜브 투하까지 약 2분을 기록했습니다.\n\n다섯 번째 소식입니다. 트럼프, 반도체 수출 통제 법안에 대규모 무역전쟁 경고. 트럼프 대통령이 대중 에이아이 칩 수출 규제 강화 법안을 두고 칩 시장 급락과 대규모 무역전쟁 가능성을 경고했습니다.\n\n여섯 번째 소식입니다. 파네시아, 에이엠디와 손잡고 씨엑스엘 메모리 확장 시장 공략. 파네시아의 피씨아이이 6.4, 씨엑스엘 3.2 퓨전 스위치가 랙 간 메모리 풀 공유를 내세우며, 에이엠디 이피와이씨 플랫폼과의 연계 사업을 모색합니다.\n\n마지막 소식입니다. 에이식스틴지 포트폴리오에 누디파이 앱과 성인 챗봇 투자 확인. 에이식스틴지 포트폴리오에 누디파이 앱과 성인 챗봇이 포함됐다는 파이낸셜타임스 보도가 나왔습니다. 확인된 근거는 기사 요약 한 줄입니다.\n\n지금까지 심볼리카 오늘의 브리핑이었습니다. 이 브리핑은 AI 음성으로 읽어 드렸습니다. 자세한 내용은 앱에서 기사를 눌러 확인해 보세요."
+}

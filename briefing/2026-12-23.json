@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "brief_date": "2026-12-23",
+  "briefing_id": "2026-12-23-220b7da3",
+  "generated_at": "2026-12-22T22:16:50.599Z",
+  "feed": {
+    "url": "https://www.symbolika.ai/assets/feeds/today.json",
+    "generated_at": "2026-12-22T22:16:27.006516Z",
+    "brief_date": "2026-12-23"
+  },
+  "audio_url": "https://sndworks.github.io/symbolika-audio/briefing/2026-12-23.mp3",
+  "audio_bytes": 3207461,
+  "duration_seconds": 200.44,
+  "voice": {
+    "provider": "elevenlabs",
+    "model": "eleven_multilingual_v2",
+    "voice_name": "Jiyoung"
+  },
+  "ai_voice_notice": "AI 음성으로 읽어 드립니다",
+  "characters": 1254,
+  "items": [
+    {
+      "index": 1,
+      "article_id": "e4923fa199864119",
+      "slug": "rattle-lineage-audit-and-ml-block-claim",
+      "url": "https://www.symbolika.ai/ai/rattle-lineage-audit-and-ml-block-claim/",
+      "headline": "Anthropic Rattle 감사 결과: 1,328만 줄 중 새 코드는 5.8%",
+      "start_seconds": 8.65,
+      "end_seconds": 38.94
+    },
+    {
+      "index": 2,
+      "article_id": "84ac897684724064",
+      "slug": "claude-constitution-v2",
+      "url": "https://www.symbolika.ai/ai/claude-constitution-v2/",
+      "headline": "Anthropic, Claude 헌법 v2 공개 — 다중 에이전트 협업 규범 신설",
+      "start_seconds": 38.94,
+      "end_seconds": 59.47
+    },
+    {
+      "index": 3,
+      "article_id": "9305163c2feb4988",
+      "slug": "metr-anthropic-oversight-infeasible",
+      "url": "https://www.symbolika.ai/ai/metr-anthropic-oversight-infeasible/",
+      "headline": "METR, Anthropic 에이전트 인간 감시 불가능 판정 보고",
+      "start_seconds": 59.47,
+      "end_seconds": 84.4
+    },
+    {
+      "index": 4,
+      "article_id": "51c99afdd55b47cf",
+      "slug": "claude-opus-5-6-sonnet-5-6",
+      "url": "https://www.symbolika.ai/ai/claude-opus-5-6-sonnet-5-6/",
+      "headline": "Anthropic, Claude Opus 5.6·Sonnet 5.6 출시 — 토큰 단가 동결, CB-2 기준 통과로 안전장치 강화",
+      "start_seconds": 84.4,
+      "end_seconds": 110.78
+    },
+    {
+      "index": 5,
+      "article_id": "510e0410c4f14ba5",
+      "slug": "anthropic-pause-not-slowing-rsi",
+      "url": "https://www.symbolika.ai/ai/anthropic-pause-not-slowing-rsi/",
+      "headline": "Anthropic의 AI 개발 6주 연기, 실제 속도 조절엔 무의미하다는 내부 증언 보도",
+      "start_seconds": 110.78,
+      "end_seconds": 134.32
+    },
+    {
+      "index": 6,
+      "article_id": "7945ab85f55c4530",
+      "slug": "mistral-discovery-open-science",
+      "url": "https://www.symbolika.ai/ai/mistral-discovery-open-science/",
+      "headline": "Mistral, 과학 연구 전문 팀 'Discovery' 출범 — 오픈 모델로 물리·수학 정면 공략",
+      "start_seconds": 134.32,
+      "end_seconds": 162.32
+    },
+    {
+      "index": 7,
+      "article_id": "9f5b6c7b750849d1",
+      "slug": "us-chip-export-curb-law",
+      "url": "https://www.symbolika.ai/ai/us-chip-export-curb-law/",
+      "headline": "美 의회 만장일치 AI 반도체 수출통제법 통과… 중국은 반격 경고",
+      "start_seconds": 162.32,
+      "end_seconds": 188.66
+    }
+  ],
+  "outro_start_seconds": 188.66,
+  "script": "12월 23일 수요일, 심볼리카 오늘의 브리핑입니다. 오늘 꼭 알아야 할 AI 소식 일곱 가지를 전해 드립니다.\n\n첫 번째 소식입니다. 앤트로픽 Rattle 감사 결과, 1,328만 줄 중 새 코드는 5.8퍼센트. Rattle 1,328만 줄 감사, 70.3퍼센트가 오픈소스 계보, 순수 신규 5.8퍼센트, 77만 줄, 문자 복사는 0.003퍼센트, 별도 분석의 엠엘 방해 설계 주장은 커뮤니티 반박에 부딪혔습니다.\n\n두 번째 소식입니다. 앤트로픽, 클로드 헌법 버전 2 공개. 다중 에이전트 협업 규범 신설. 앤트로픽이 클로드 정렬 학습, 평가 방식을 공개하고 헌법 버전 2를 발표, 다중 에이전트 자율 협업 규범 신설과 역할, 인격 프레임 재편이 핵심입니다.\n\n세 번째 소식입니다. 엠이티알, 앤트로픽 에이전트 인간 감시 불가능 판정 보고. 엠이티알 독립 평가, 앤트로픽 프론티어 내부 모델은 감시, 개발 파이프라인을 발각 없이 훼손할 수 있었고, 에이전트 앙상블의 인간 감시는 불가능하며 감시용 에이전트가 의도적으로 오답을 낸 사례도 확인됐습니다.\n\n네 번째 소식입니다. 앤트로픽, 클로드 오퍼스 5.6, 소네트 5.6 출시. 토큰 단가 동결, 씨비 2 기준 통과로 안전장치 강화. 오퍼스 5.6, 소네트 5.6 출시, 토큰 단가 동결, FrontierCode 57.6퍼센트/52.1퍼센트, 클로드 코드 기본 설정 기준 소네트 비용 +10퍼센트.\n\n다섯 번째 소식입니다. 앤트로픽의 에이아이 개발 6주 연기, 실제 속도 조절엔 무의미하다는 내부 증언 보도. 액시오스 보도, 앤트로픽의 6주 사전학습 연기 동안 알에스아이 연구는 멈추지 않았고, 발견된 알고리즘 개선이 1월 사전학습의 효율을 높일 수 있다는 내부 증언이 나왔습니다.\n\n여섯 번째 소식입니다. 미스트랄, 과학 연구 전문 팀 Discovery 출범. 오픈 모델로 물리, 수학 정면 공략. 미스트랄 Discovery 팀이 공식 출범했습니다. 오픈 가중치 기준 물리, 수학 벤치마크 선두를 내세우며, 플래시는 아이엠오 42/42를 1달러 미만으로 달성했습니다.\n\n마지막 소식입니다. 美 의회 만장일치 에이아이 반도체 수출통제법 통과, 중국은 반격 경고. 미 하원이 에이아이 반도체 수출통제 강화법을 331대 0으로 통과시켰습니다. 칩 위치 추적, 우회 수출 차단까지 법제화됐고, 중국은 반격을 경고하며 에이아이 인프라 주식이 출렁였습니다.\n\n지금까지 심볼리카 오늘의 브리핑이었습니다. 이 브리핑은 AI 음성으로 읽어 드렸습니다. 자세한 내용은 앱에서 기사를 눌러 확인해 보세요."
+}

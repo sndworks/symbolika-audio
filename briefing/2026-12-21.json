@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "brief_date": "2026-12-21",
+  "briefing_id": "2026-12-21-02a0fcbd",
+  "generated_at": "2026-12-20T22:12:54.489Z",
+  "feed": {
+    "url": "https://www.symbolika.ai/assets/feeds/today.json",
+    "generated_at": "2026-12-20T22:04:39.696587Z",
+    "brief_date": "2026-12-21"
+  },
+  "audio_url": "https://sndworks.github.io/symbolika-audio/briefing/2026-12-21.mp3",
+  "audio_bytes": 2752722,
+  "duration_seconds": 172.02,
+  "voice": {
+    "provider": "elevenlabs",
+    "model": "eleven_multilingual_v2",
+    "voice_name": "Jiyoung"
+  },
+  "ai_voice_notice": "AI 음성으로 읽어 드립니다",
+  "characters": 1042,
+  "items": [
+    {
+      "index": 1,
+      "article_id": "a669425181be40ff",
+      "slug": "anthropic-llm-research-safeguards",
+      "url": "https://www.symbolika.ai/ai/anthropic-llm-research-safeguards/",
+      "headline": "Anthropic, 다음 Opus부터 LLM 사전학습 연구 차단 — 학습 단계 자체에 제한까지",
+      "start_seconds": 9.52,
+      "end_seconds": 35.27
+    },
+    {
+      "index": 2,
+      "article_id": "79c716441d3648fd",
+      "slug": "oracle-openai-gas-pipeline-delay-79c7",
+      "url": "https://www.symbolika.ai/ai/oracle-openai-gas-pipeline-delay-79c7/",
+      "headline": "Oracle-OpenAI 뉴멕시코 데이터센터 가스관, 3개월 더 지연",
+      "start_seconds": 35.27,
+      "end_seconds": 55.67
+    },
+    {
+      "index": 3,
+      "article_id": "a51d8c4922fe4839",
+      "slug": "us-ai-suan-fa-algorijeum-sucultongje",
+      "url": "https://www.symbolika.ai/ai/us-ai-suan-fa-algorijeum-sucultongje/",
+      "headline": "美, AI 반도체 이어 알고리즘까지 수출통제 확대… 용산 유통망까지 규제망",
+      "start_seconds": 55.67,
+      "end_seconds": 78.46
+    },
+    {
+      "index": 4,
+      "article_id": "15fcd4ff34194df6",
+      "slug": "xiamen-university-ai-college",
+      "url": "https://www.symbolika.ai/ai/xiamen-university-ai-college/",
+      "headline": "샤먼대학교, 인공지능대학 신설 발표",
+      "start_seconds": 78.46,
+      "end_seconds": 94.06
+    },
+    {
+      "index": 5,
+      "article_id": "44001928022d4917",
+      "slug": "faa-ai-air-traffic-control",
+      "url": "https://www.symbolika.ai/ai/faa-ai-air-traffic-control/",
+      "headline": "FAA, 고고도 항공관제에 AI 도입 추진 보도",
+      "start_seconds": 94.06,
+      "end_seconds": 113.14
+    },
+    {
+      "index": 6,
+      "article_id": "64fbd9d8315f4430",
+      "slug": "gwangju-national-ai-dc-results",
+      "url": "https://www.symbolika.ai/ai/gwangju-national-ai-dc-results/",
+      "headline": "광주 국가 AI데이터센터 고도화 성과보고회 — B200·B300 지원 결과 공개",
+      "start_seconds": 113.14,
+      "end_seconds": 141.78
+    },
+    {
+      "index": 7,
+      "article_id": "6be22064ba9e4ad2",
+      "slug": "chungnam-ai-datacenter-groundbreaking",
+      "url": "https://www.symbolika.ai/ai/chungnam-ai-datacenter-groundbreaking/",
+      "headline": "충남도, 3조3150억 AI 데이터센터 첫 착공",
+      "start_seconds": 141.78,
+      "end_seconds": 159.9
+    }
+  ],
+  "outro_start_seconds": 159.9,
+  "script": "12월 21일 월요일, 심볼리카 오늘의 브리핑입니다. 오늘 꼭 알아야 할 AI 소식 일곱 가지를 전해 드립니다.\n\n첫 번째 소식입니다. 앤트로픽, 다음 오퍼스부터 엘엘엠 사전학습 연구 차단. 학습 단계 자체에 제한까지. 다음 오퍼스부터 사전학습 데이터, 토크나이저, 아키텍처, 옵티마이저, 스케일링 연구가 기본 차단됩니다. 차단은 보이고, 폴백은 이전 클로드 모델로 자동 전환됩니다.\n\n두 번째 소식입니다. 오라클 오픈에이아이 뉴멕시코 데이터센터 가스관, 3개월 더 지연. 오라클의 Project Jupiter, 뉴멕시코, 연료 공급용 Green Chile 가스관 가동이 5월 17일로 재연기, 원 일정 대비 두 번째 지연.\n\n세 번째 소식입니다. 美, 에이아이 반도체 이어 알고리즘까지 수출통제 확대, 용산 유통망까지 규제망. 미국의 대중 에이아이 수출통제가 반도체에서 알고리즘으로 확대됐고, 우회수출 차단을 위해 용산 전자상가 유통망까지 규제망이 확대됐습니다.\n\n네 번째 소식입니다. 샤먼대학교, 인공지능대학 신설 발표. 샤먼대학교가 인공지능대학을 독립 조직으로 신설하고, 중국 매체 3곳이 이를 보도했습니다.\n\n다섯 번째 소식입니다. 에프에이에이, 고고도 항공관제에 에이아이 도입 추진 보도. 에프에이에이가 고고도 관제 업무 일부를 에이아이로 이관하는 방안을 추진 중이며, 인력들은 지난달 이 계획을 통보받은 것으로 보도됐습니다.\n\n여섯 번째 소식입니다. 광주 국가 에이아이데이터센터 고도화 성과보고회. 비200, 비300 지원 결과 공개. 광주 국가 에이아이데이터센터 고도화 사업이 에이치100, 비200, 비300으로 자원을 고도화했고, 대표 우수사례인 슈퍼브에이아이는 연속 학습으로 버전당 학습 비용을 13분의 1로 줄였습니다.\n\n마지막 소식입니다. 충남도, 3조3150억 에이아이 데이터센터 첫 착공. 충남도가 3조3150억 원 규모 에이아이 데이터센터를 착공하며 에이아이 수도 전략의 첫 단계에 들어갔습니다.\n\n지금까지 심볼리카 오늘의 브리핑이었습니다. 이 브리핑은 AI 음성으로 읽어 드렸습니다. 자세한 내용은 앱에서 기사를 눌러 확인해 보세요."
+}

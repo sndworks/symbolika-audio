@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "brief_date": "2026-12-16",
+  "briefing_id": "2026-12-16-27732f4c",
+  "generated_at": "2026-12-15T16:00:24.354Z",
+  "feed": {
+    "url": "https://www.symbolika.ai/assets/feeds/today.json",
+    "generated_at": "2026-12-15T15:54:15.688989Z",
+    "brief_date": "2026-12-16"
+  },
+  "audio_url": "https://sndworks.github.io/symbolika-audio/briefing/2026-12-16.mp3",
+  "audio_bytes": 3031083,
+  "duration_seconds": 189.41,
+  "voice": {
+    "provider": "elevenlabs",
+    "model": "eleven_multilingual_v2",
+    "voice_name": "Jiyoung"
+  },
+  "ai_voice_notice": "AI 음성으로 읽어 드립니다",
+  "characters": 1184,
+  "items": [
+    {
+      "index": 1,
+      "article_id": "45ba5d7763874f04",
+      "slug": "openai-skydive-computer-use",
+      "url": "https://www.symbolika.ai/ai/openai-skydive-computer-use/",
+      "headline": "OpenAI, 실시간 컴퓨터 사용 기능 Skydive 공개 — 스크린샷 대신 라이브 비디오 스트림",
+      "start_seconds": 10.03,
+      "end_seconds": 37.06
+    },
+    {
+      "index": 2,
+      "article_id": "abc4bb2cf1d94c9e",
+      "slug": "deepseek-v4-1-flash-1214-release",
+      "url": "https://www.symbolika.ai/ai/deepseek-v4-1-flash-1214-release/",
+      "headline": "DeepSeek V4.1-Flash-1214 출시 — 구조 그대로 에이전트 성능을 크게 끌어올리다",
+      "start_seconds": 37.06,
+      "end_seconds": 62.09
+    },
+    {
+      "index": 3,
+      "article_id": "83a86c0cd44143aa",
+      "slug": "olmicro-100k-downloads-community",
+      "url": "https://www.symbolika.ai/ai/olmicro-100k-downloads-community/",
+      "headline": "Olmicro 공개 1주일 만에 Hugging Face 다운로드 10만 건 돌파",
+      "start_seconds": 62.09,
+      "end_seconds": 84.95
+    },
+    {
+      "index": 4,
+      "article_id": "a228e90987da4f19",
+      "slug": "cloudflare-ai-computing-deal",
+      "url": "https://www.symbolika.ai/ai/cloudflare-ai-computing-deal/",
+      "headline": "Cloudflare, 미국 AI 기업과 7년·86억 달러 규모 컴퓨팅 계약 체결",
+      "start_seconds": 84.95,
+      "end_seconds": 113.38
+    },
+    {
+      "index": 5,
+      "article_id": "0048ab96604a4c85",
+      "slug": "nvidia-halts-china-compliant-chip-shipments",
+      "url": "https://www.symbolika.ai/ai/nvidia-halts-china-compliant-chip-shipments/",
+      "headline": "Nvidia, 수출 규제 부합 칩의 대중국 출하를 전면 중단",
+      "start_seconds": 113.38,
+      "end_seconds": 134.65
+    },
+    {
+      "index": 6,
+      "article_id": "7cced54a61e647dc",
+      "slug": "claude-home-screen-widgets-7cce",
+      "url": "https://www.symbolika.ai/ai/claude-home-screen-widgets-7cce/",
+      "headline": "Claude, 홈 스크린 위젯 베타 출시 — 대화 한 마디로 나만의 위젯",
+      "start_seconds": 134.65,
+      "end_seconds": 159.24
+    },
+    {
+      "index": 7,
+      "article_id": "7f5db76581454d5c",
+      "slug": "g20-ai-guardrails-consensus",
+      "url": "https://www.symbolika.ai/ai/g20-ai-guardrails-consensus/",
+      "headline": "G20 정상들, AI 가드레일 필요성에 초기 합의",
+      "start_seconds": 159.24,
+      "end_seconds": 177.67
+    }
+  ],
+  "outro_start_seconds": 177.67,
+  "script": "12월 16일 수요일, 심볼리카 오늘의 브리핑입니다. 오늘 꼭 알아야 할 AI 소식 일곱 가지를 전해 드립니다.\n\n첫 번째 소식입니다. 오픈에이아이, 실시간 컴퓨터 사용 기능 Skydive 공개. 스크린샷 대신 라이브 비디오 스트림. Skydive가 챗지피티 맥오에스 앱에 실시간 computer use로 등장, 라이브 비디오 스트림 전환으로 같은 모델 기준 17에서 26배 빨라졌고, 개입은 음성, 텍스트로 중간에 가능합니다.\n\n두 번째 소식입니다. 딥시크 브이4.1 플래시 1214 출시. 구조 그대로 에이전트 성능을 크게 끌어올리입니다. 브이4.1 플래시 1214는 아키텍처 변경 없이 도구 병렬 호출, 씨유에이를 강화했고, 기존 모델명 deepseek 플래시 로 가격 유지 호출이 가능합니다.\n\n세 번째 소식입니다. Olmicro 공개 1주일 만에 허깅페이스 다운로드 10만 건 돌파. Olmicro 5종이 공개 1주일 만에 허깅페이스 다운로드 10만 건을 넘겼고, 커뮤니티가 100만 토큰 컨텍스트 확장, LiteRT 엘엠 온디바이스 구동, 알엘 단독 코딩 퍼즐 학습까지 검증했습니다.\n\n네 번째 소식입니다. Cloudflare, 미국 에이아이 기업과 7년, 86억 달러 규모 컴퓨팅 계약 체결. Cloudflare가 미국 주요 에이아이 기업과 7년, 86억 달러 이상 컴퓨팅 계약을 체결했습니다. 79억 달러는 씨피유 인프라, 7.5억 달러는 선불 클라우드 크레딧이며 상대방은 비공개입니다.\n\n다섯 번째 소식입니다. 엔비디아, 수출 규제 부합 칩의 대중국 출하를 전면 중단. 엔비디아가 수출 규정 부합 칩 4종의 대중국 출하를 중단하고 알티엑스 프로 5500의 12월 출하 계획도 취소했습니다.\n\n여섯 번째 소식입니다. 클로드, 홈 스크린 위젯 베타 출시. 대화 한 마디로 나만의 위젯. 클로드가 홈 스크린 위젯을 베타 출시했습니다. 프로, 맥스, 울트라, 아이오에스 26.4+/안드로이드 12+, 안드로이드에선 위젯 내 스크롤, 타이핑 지원.\n\n마지막 소식입니다. 지20 정상들, 에이아이 가드레일 필요성에 초기 합의. 지20 정상들이 에이아이 가드레일 필요성에 초기 공감대를 형성했고, 핀란드의 Stubb 대통령은 6개월 내 에이아이 사고 가능성을 경고했습니다.\n\n지금까지 심볼리카 오늘의 브리핑이었습니다. 이 브리핑은 AI 음성으로 읽어 드렸습니다. 자세한 내용은 앱에서 기사를 눌러 확인해 보세요."
+}

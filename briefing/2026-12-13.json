@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "brief_date": "2026-12-13",
+  "briefing_id": "2026-12-13-79e28c0f",
+  "generated_at": "2026-12-13T00:42:11.132Z",
+  "feed": {
+    "url": "https://www.symbolika.ai/assets/feeds/today.json",
+    "generated_at": "2026-12-13T00:38:55.255883Z",
+    "brief_date": "2026-12-13"
+  },
+  "audio_url": "https://sndworks.github.io/symbolika-audio/briefing/2026-12-13.mp3",
+  "audio_bytes": 2733078,
+  "duration_seconds": 170.79,
+  "voice": {
+    "provider": "elevenlabs",
+    "model": "eleven_multilingual_v2",
+    "voice_name": "Jiyoung"
+  },
+  "ai_voice_notice": "AI 음성으로 읽어 드립니다",
+  "characters": 1089,
+  "items": [
+    {
+      "index": 1,
+      "article_id": "84807ddca7564ef1",
+      "slug": "openai-12-math-papers",
+      "url": "https://www.symbolika.ai/ai/openai-12-math-papers/",
+      "headline": "OpenAI, 수학 논문 12편 공개 — 리만 가설 확장판·abc 추측 해결 주장",
+      "start_seconds": 9.32,
+      "end_seconds": 37.27
+    },
+    {
+      "index": 2,
+      "article_id": "93840ea715b14c79",
+      "slug": "teknium-live-voice-mode-update",
+      "url": "https://www.symbolika.ai/ai/teknium-live-voice-mode-update/",
+      "headline": "Teknium, 다음 업데이트에서 라이브 보이스 모드 대폭 개선 작업 중",
+      "start_seconds": 37.27,
+      "end_seconds": 56.72
+    },
+    {
+      "index": 3,
+      "article_id": "f8535e1eabe44a2b",
+      "slug": "voice-arena-medical-safety-benchmark",
+      "url": "https://www.symbolika.ai/ai/voice-arena-medical-safety-benchmark/",
+      "headline": "Voice Arena, 의료 STT 안전 벤치마크 추가 — 948개 임계 용어로 오류 잡는다",
+      "start_seconds": 56.72,
+      "end_seconds": 79.1
+    },
+    {
+      "index": 4,
+      "article_id": "1b661a7e8643429e",
+      "slug": "trump-ai-cybersecurity-memo",
+      "url": "https://www.symbolika.ai/ai/trump-ai-cybersecurity-memo/",
+      "headline": "Trump, AI로 사이버보안 강화 요구하는 국가안보 메모 서명",
+      "start_seconds": 79.1,
+      "end_seconds": 97.77
+    },
+    {
+      "index": 5,
+      "article_id": "09c99150913a469f",
+      "slug": "huawei-ascend-1-million",
+      "url": "https://www.symbolika.ai/ai/huawei-ascend-1-million/",
+      "headline": "화웨이, AI칩 어센드 출하량 100만 개 돌파…연매출 1조 위안 전망",
+      "start_seconds": 97.77,
+      "end_seconds": 116.74
+    },
+    {
+      "index": 6,
+      "article_id": "db7a8587f2aa47b8",
+      "slug": "nvidia-filing-partner-funding-strain",
+      "url": "https://www.symbolika.ai/ai/nvidia-filing-partner-funding-strain/",
+      "headline": "Nvidia, SEC 보고서에 처음으로 파트너 자금난 경고",
+      "start_seconds": 116.74,
+      "end_seconds": 140.83
+    },
+    {
+      "index": 7,
+      "article_id": "19aece035aeb418e",
+      "slug": "sandisk-ai-datacenter-demand",
+      "url": "https://www.symbolika.ai/ai/sandisk-ai-datacenter-demand/",
+      "headline": "Sandisk, AI 데이터센터 수요 강세 — 소비자 시장은 둔화",
+      "start_seconds": 140.83,
+      "end_seconds": 159.8
+    }
+  ],
+  "outro_start_seconds": 159.8,
+  "script": "12월 13일 일요일, 심볼리카 오늘의 브리핑입니다. 오늘 꼭 알아야 할 AI 소식 일곱 가지를 전해 드립니다.\n\n첫 번째 소식입니다. 오픈에이아이, 수학 논문 12편 공개. 리만 가설 확장판, abc 추측 해결 주장. 오픈에이아이가 수학 논문 12편을 공개하고, 확장 리만 가설, abc 추측, Schanuel 추측에 대해 Lean 기계 검증 가능 증명을 함께 제공했습니다. 검증은 이제 커뮤니티 몫입니다.\n\n두 번째 소식입니다. Teknium, 다음 업데이트에서 라이브 보이스 모드 대폭 개선 작업 중. Teknium이 다음 업데이트용 라이브 보이스 모드 개선을 a ton 규모로 작업 중이라 예고했습니다. 세부 항목, 일정은 미공개.\n\n세 번째 소식입니다. 보이스 Arena, 의료 에스티티 안전 벤치마크 추가. 948개 임계 용어로 오류 잡습니다. 보이스 Arena가 의료 에스티티 전용 테스트를 추가했습니다. 948개 임계 임상 용어 기준으로 단어 오류율과 임상 오류가 분리되어 채점됩니다.\n\n네 번째 소식입니다. 트럼프, 에이아이로 사이버보안 강화 요구하는 국가안보 메모 서명. 트럼프 행정부가 에이아이로 미국 사이버보안을 강화하라는 국가안보 대통령 메모에 서명했습니다. 다만 세부는 단일 경유 보도 단계입니다.\n\n다섯 번째 소식입니다. 화웨이, 에이아이칩 어센드 출하량 100만 개 돌파, 연매출 1조 위안 전망. 화웨이 어센드 에이아이칩 올해 출하량 100만 개 돌파, 연매출도 사상 첫 1조 위안 전망.\n\n여섯 번째 소식입니다. 엔비디아, 미국 증권거래위원회 보고서에 처음으로 파트너 자금난 경고. 엔비디아가 미국 증권거래위원회 공시에 처음으로 에이아이 데이터센터 파트너의 자금, 부지, 전력 조달 난을 명시하고, 그 부담이 구매자에게 전이된다고 경고했습니다.\n\n마지막 소식입니다. Sandisk, 에이아이 데이터센터 수요 강세. 소비자 시장은 둔화. Sandisk의 에이아이 데이터센터 수요가 견조한 가운데 소비자용 시장은 둔화, 같은 플래시 공급망 안에서 수요 축이 이동하는 신호입니다.\n\n지금까지 심볼리카 오늘의 브리핑이었습니다. 이 브리핑은 AI 음성으로 읽어 드렸습니다. 자세한 내용은 앱에서 기사를 눌러 확인해 보세요."
+}

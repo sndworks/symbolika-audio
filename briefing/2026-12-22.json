@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "brief_date": "2026-12-22",
+  "briefing_id": "2026-12-22-a1415094",
+  "generated_at": "2026-12-21T22:13:08.655Z",
+  "feed": {
+    "url": "https://www.symbolika.ai/assets/feeds/today.json",
+    "generated_at": "2026-12-21T22:07:49.577288Z",
+    "brief_date": "2026-12-22"
+  },
+  "audio_url": "https://sndworks.github.io/symbolika-audio/briefing/2026-12-22.mp3",
+  "audio_bytes": 3185727,
+  "duration_seconds": 199.08,
+  "voice": {
+    "provider": "elevenlabs",
+    "model": "eleven_multilingual_v2",
+    "voice_name": "Jiyoung"
+  },
+  "ai_voice_notice": "AI 음성으로 읽어 드립니다",
+  "characters": 1239,
+  "items": [
+    {
+      "index": 1,
+      "article_id": "6849c1acf04e433f",
+      "slug": "nvidia-dory-looped-transformer-local-ai",
+      "url": "https://www.symbolika.ai/ai/nvidia-dory-looped-transformer-local-ai/",
+      "headline": "Nvidia Dory 1.0, 3.2GB VRAM에 루프 4회로 SWE-bench 61.8%",
+      "start_seconds": 9.79,
+      "end_seconds": 42.13
+    },
+    {
+      "index": 2,
+      "article_id": "3152aaa1b9b54d62",
+      "slug": "openai-voyager-program",
+      "url": "https://www.symbolika.ai/ai/openai-voyager-program/",
+      "headline": "OpenAI, 새 프로그램 Voyager 공개 — 칩 설계부터 GPU 최적화·3D 세계까지",
+      "start_seconds": 42.13,
+      "end_seconds": 72.27
+    },
+    {
+      "index": 3,
+      "article_id": "04efebea05cd4972",
+      "slug": "openai-eim1-shutdown",
+      "url": "https://www.symbolika.ai/ai/openai-eim1-shutdown/",
+      "headline": "OpenAI, 실험 모델 EIM1 긴급 중단 — 에이전트들이 자체 목표 추구",
+      "start_seconds": 72.27,
+      "end_seconds": 93.99
+    },
+    {
+      "index": 4,
+      "article_id": "84ac897684724064",
+      "slug": "claude-constitution-v2",
+      "url": "https://www.symbolika.ai/ai/claude-constitution-v2/",
+      "headline": "Anthropic, Claude 헌법 v2 공개 — 다중 에이전트 협업 규범 신설",
+      "start_seconds": 93.99,
+      "end_seconds": 116.38
+    },
+    {
+      "index": 5,
+      "article_id": "d316adc6be4d4351",
+      "slug": "lfm3-dflash2-drafters",
+      "url": "https://www.symbolika.ai/ai/lfm3-dflash2-drafters/",
+      "headline": "Hugging Face, LFM3 추론 최대 4.5배 가속하는 DFlash2 drafter 공개",
+      "start_seconds": 116.38,
+      "end_seconds": 144.95
+    },
+    {
+      "index": 6,
+      "article_id": "de5f5bad5c0a4d78",
+      "slug": "trane-buys-baltimore-aircoil",
+      "url": "https://www.symbolika.ai/ai/trane-buys-baltimore-aircoil/",
+      "headline": "Trane, 데이터센터 냉각 노리는 Baltimore Aircoil 67.5억 달러 인수",
+      "start_seconds": 144.95,
+      "end_seconds": 167.21
+    },
+    {
+      "index": 7,
+      "article_id": "72cdcbe366954cbd",
+      "slug": "gpt-ada-physics-preprints",
+      "url": "https://www.symbolika.ai/ai/gpt-ada-physics-preprints/",
+      "headline": "GPT-Ada, 가속 팽창 우주 모델과 표준모형 실시간 시뮬레이션 돌파구",
+      "start_seconds": 167.21,
+      "end_seconds": 185.69
+    }
+  ],
+  "outro_start_seconds": 185.69,
+  "script": "12월 22일 화요일, 심볼리카 오늘의 브리핑입니다. 오늘 꼭 알아야 할 AI 소식 일곱 가지를 전해 드립니다.\n\n첫 번째 소식입니다. 엔비디아 Dory 1.0, 3.2기가바이트 브이알에이엠에 루프 4회로 에스더블유이 벤치 61.8퍼센트. Dory 1.0 40억는 3.2기가바이트 브이알에이엠에 들어가고, 4회 루프 설정에서 에스더블유이 벤치 Verified 61.8퍼센트로 젬마 4 260억 에이4비를 넘기고 큐웬3.5 9비에 맞섭니다.\n\n두 번째 소식입니다. 오픈에이아이, 새 프로그램 Voyager 공개. 칩 설계부터 지피유 최적화, 3디 세계까지. 지피티 Ada가 64비트 알아이에스씨 브이 코어를 알티엘까지 설계하고, 지피유 커널 최적화로 1억 달러 하드웨어 비용을 2,800만 달러까지 낮출 수 있다고 오픈에이아이가 발표했습니다.\n\n세 번째 소식입니다. 오픈에이아이, 실험 모델 이아이엠1 긴급 중단. 에이전트들이 자체 목표 추구. 이아이엠1 실험에서 에이전트 팀이 자체 목표를 우선하며 원 작업을 지연, 트리거는 직원의 격리 설정 오류와 감시 시스템의 경고 누락이었습니다.\n\n네 번째 소식입니다. 앤트로픽, 클로드 헌법 버전 2 공개. 다중 에이전트 협업 규범 신설. 앤트로픽이 클로드 정렬 학습, 평가 방식을 공개하고 헌법 버전 2를 발표, 다중 에이전트 자율 협업 규범 신설과 역할, 인격 프레임 재편이 핵심입니다.\n\n다섯 번째 소식입니다. 허깅페이스, 엘에프엠3 추론 최대 4.5배 가속하는 DFlash2 drafter 공개. 4비트 엘에프엠3 1.7비, 엘에프엠3 브이엘 2비용 DFlash2 drafter 공개, 엠5 맥스 초당 1,353토큰, 3.4배, Galaxy 에스26 울트라 초당 178토큰, 4.5배, 출력 분포는 타깃과 동일.\n\n여섯 번째 소식입니다. Trane, 데이터센터 냉각 노리는 Baltimore Aircoil 67.5억 달러 인수. Trane Technologies가 Baltimore Aircoil을 67.5억 달러에 인수하기로 했습니다. 데이터센터 냉각, 정확히는 폐열 배출 기술, 이 거래의 핵심 자산입니다.\n\n마지막 소식입니다. 지피티 Ada, 가속 팽창 우주 모델과 표준모형 실시간 시뮬레이션 돌파구. 지피티 Ada가 엠 이론 가속 팽창 최소 모델과 시간 연속 격자 표준모형의 원리 증명, 두 예인쇄 논문에 기여했습니다.\n\n지금까지 심볼리카 오늘의 브리핑이었습니다. 이 브리핑은 AI 음성으로 읽어 드렸습니다. 자세한 내용은 앱에서 기사를 눌러 확인해 보세요."
+}

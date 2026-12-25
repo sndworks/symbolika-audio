@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "brief_date": "2026-12-18",
+  "briefing_id": "2026-12-18-492e1e8f",
+  "generated_at": "2026-12-17T22:13:33.399Z",
+  "feed": {
+    "url": "https://www.symbolika.ai/assets/feeds/today.json",
+    "generated_at": "2026-12-17T22:11:50.945274Z",
+    "brief_date": "2026-12-18"
+  },
+  "audio_url": "https://sndworks.github.io/symbolika-audio/briefing/2026-12-18.mp3",
+  "audio_bytes": 3115092,
+  "duration_seconds": 194.66,
+  "voice": {
+    "provider": "elevenlabs",
+    "model": "eleven_multilingual_v2",
+    "voice_name": "Jiyoung"
+  },
+  "ai_voice_notice": "AI 음성으로 읽어 드립니다",
+  "characters": 1228,
+  "items": [
+    {
+      "index": 1,
+      "article_id": "06c6263fd4844dd1",
+      "slug": "claude-conjectures",
+      "url": "https://www.symbolika.ai/ai/claude-conjectures/",
+      "headline": "Anthropic, Claude 에이전트가 찾은 생물학 추측 270개 공개 — 검증 지원에 최대 1억 달러",
+      "start_seconds": 9.99,
+      "end_seconds": 40.47
+    },
+    {
+      "index": 2,
+      "article_id": "3cfa93bef0194606",
+      "slug": "lutnick-senate-hearing-chip-export-controls",
+      "url": "https://www.symbolika.ai/ai/lutnick-senate-hearing-chip-export-controls/",
+      "headline": "러트닉, 상원서 “수출통제 주체는 무역팀”…사퇴 요구 잇따라",
+      "start_seconds": 40.47,
+      "end_seconds": 68.51
+    },
+    {
+      "index": 3,
+      "article_id": "b9865da2f2a54627",
+      "slug": "lutnick-nvidia-export-hearing",
+      "url": "https://www.symbolika.ai/ai/lutnick-nvidia-export-hearing/",
+      "headline": "Lutnick 상무장관, Nvidia 반도체 수출규제 관련 양당 의회 청문회에 출석한다",
+      "start_seconds": 68.51,
+      "end_seconds": 89.81
+    },
+    {
+      "index": 4,
+      "article_id": "019808e4c16647b3",
+      "slug": "embeddinggemma-biomedicine",
+      "url": "https://www.symbolika.ai/ai/embeddinggemma-biomedicine/",
+      "headline": "Google DeepMind, 의료용 임베딩 모델 EmbeddingGemma for Biomedicine 공개",
+      "start_seconds": 89.81,
+      "end_seconds": 118.01
+    },
+    {
+      "index": 5,
+      "article_id": "cb4835ee5ebb4ff2",
+      "slug": "mistral-nemochonk-torrent-release",
+      "url": "https://www.symbolika.ai/ai/mistral-nemochonk-torrent-release/",
+      "headline": "Mistral, 새 모델 두 개를 토렌트로 조용히 공개하다",
+      "start_seconds": 118.01,
+      "end_seconds": 134.25
+    },
+    {
+      "index": 6,
+      "article_id": "aa5d2cc9b6514c08",
+      "slug": "cohere-north-code-sovereign-coding-platform",
+      "url": "https://www.symbolika.ai/ai/cohere-north-code-sovereign-coding-platform/",
+      "headline": "Cohere, 기업용 코딩 플랫폼 North Code 공개",
+      "start_seconds": 134.25,
+      "end_seconds": 158.03
+    },
+    {
+      "index": 7,
+      "article_id": "abee4c797ce542e8",
+      "slug": "molmo3-finetune-vllm",
+      "url": "https://www.symbolika.ai/ai/molmo3-finetune-vllm/",
+      "headline": "Ai2, Molmo 3 파인튜닝 코드 공개 및 vLLM 플러그인 공개",
+      "start_seconds": 158.03,
+      "end_seconds": 182.39
+    }
+  ],
+  "outro_start_seconds": 182.39,
+  "script": "12월 18일 금요일, 심볼리카 오늘의 브리핑입니다. 오늘 꼭 알아야 할 AI 소식 일곱 가지를 전해 드립니다.\n\n첫 번째 소식입니다. 앤트로픽, 클로드 에이전트가 찾은 생물학 추측 270개 공개. 검증 지원에 최대 1억 달러. 클로드 에이전트 스웜이 공개 유전체 데이터에서 230만 개 단서를 만들고 270개 추측으로 정제됐습니다. 인간 과학자 17명이 걸러냈고, 검증 비용은 앤트로픽이 최대 1억 달러로 부담합니다.\n\n두 번째 소식입니다. 러트닉, 상원서 수출통제 주체는 무역팀, 사퇴 요구 잇따라. 러트닉 상무장관이 상원 청문회에서 메가스피드의 판매금지 목록 등재를 거래제한 목록 등재와 동급으로 주장했지만 전직 상무부 직원들은 즉각 반박했습니다. 수출통제 실무 책임 소재도 무역팀으로 떠넘겼습니다.\n\n세 번째 소식입니다. 러트닉 상무장관, 엔비디아 반도체 수출규제 관련 양당 의회 청문회에 출석합니다. 상무장관 하워드 러트닉이 목요일 의회 조사에 증인으로 출석합니다. 쟁점은 엔비디아 첨단 에이아이 칩 수출 통제의 집행 실패 의혹입니다.\n\n네 번째 소식입니다. 구글 딥마인드, 의료용 임베딩 모델 EmbeddingGemma for Biomedicine 공개. 의료 영상, 임상 텍스트, 단일세포 데이터를 768차원 단일 공간에 통합하는 EmbeddingGemma for Biomedicine이 공개됐습니다. 33개 벤치마크 중 32개 선행, 온디바이스 200메가바이트 미만, 완전 오프라인 검색, 래그 지원.\n\n다섯 번째 소식입니다. 미스트랄, 새 모델 두 개를 토렌트로 조용히 공개합니다. 미스트랄이 NemoChonk 나노, 플래시를 엠엑스에프피4로 토렌트 배포, 벤치마크, 문서 0, 마그넷 링크만.\n\n여섯 번째 소식입니다. 코히어, 기업용 코딩 플랫폼 North 코드 공개. 코히어가 North 코드를 공개했습니다. 코딩, 코드리뷰, 보안 에이전트를 중앙 거버넌스로 묶고, 모델 무관, 전용 인프라 배포를 지원하는 기업용 플랫폼입니다. 온프레미스는 2027년 예정.\n\n마지막 소식입니다. Ai2, 몰모 3 파인튜닝 코드 공개 및 브이엘엘엠 플러그인 공개. 몰모 3 파인튜닝 코드가 공개됐고, 브이엘엘엠 플러그인이 어텐션 기반 포인팅, 세그멘테이션 헤드를 브이엘엘엠 파이프라인에 싣습니다. 프리픽스 캐싱 미지원이 유일한 명시적 트레이드오픕니다.\n\n지금까지 심볼리카 오늘의 브리핑이었습니다. 이 브리핑은 AI 음성으로 읽어 드렸습니다. 자세한 내용은 앱에서 기사를 눌러 확인해 보세요."
+}

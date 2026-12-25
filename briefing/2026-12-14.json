@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "brief_date": "2026-12-14",
+  "briefing_id": "2026-12-14-5ac0fabf",
+  "generated_at": "2026-12-13T22:16:20.022Z",
+  "feed": {
+    "url": "https://www.symbolika.ai/assets/feeds/today.json",
+    "generated_at": "2026-12-13T22:08:35.334166Z",
+    "brief_date": "2026-12-14"
+  },
+  "audio_url": "https://sndworks.github.io/symbolika-audio/briefing/2026-12-14.mp3",
+  "audio_bytes": 3188653,
+  "duration_seconds": 199.26,
+  "voice": {
+    "provider": "elevenlabs",
+    "model": "eleven_multilingual_v2",
+    "voice_name": "Jiyoung"
+  },
+  "ai_voice_notice": "AI 음성으로 읽어 드립니다",
+  "characters": 1233,
+  "items": [
+    {
+      "index": 1,
+      "article_id": "93c2ab4dcf344817",
+      "slug": "softbank-divests-skyvault-alice-huang",
+      "url": "https://www.symbolika.ai/ai/softbank-divests-skyvault-alice-huang/",
+      "headline": "SoftBank, 데이터 센터 스타트업 SkyVault 매각 — Alice Huang 인연 우려가 이유",
+      "start_seconds": 10.11,
+      "end_seconds": 39.08
+    },
+    {
+      "index": 2,
+      "article_id": "2fa4328e406e439a",
+      "slug": "openai-erh-lean-verification",
+      "url": "https://www.symbolika.ai/ai/openai-erh-lean-verification/",
+      "headline": "OpenAI, 리만 가설 형식 증명 공개 — Lean 외부 검증 통과, 명제 일치는 별개",
+      "start_seconds": 39.08,
+      "end_seconds": 68.81
+    },
+    {
+      "index": 3,
+      "article_id": "197c7192e2384cfa",
+      "slug": "databricks-reference-architectures",
+      "url": "https://www.symbolika.ai/ai/databricks-reference-architectures/",
+      "headline": "Databricks, 70개 산업별 인터랙티브 레퍼런스 아키텍처 공개",
+      "start_seconds": 68.81,
+      "end_seconds": 93.89
+    },
+    {
+      "index": 4,
+      "article_id": "1fb7931b44b3414b",
+      "slug": "g20-ai-safety-deal-2027",
+      "url": "https://www.symbolika.ai/ai/g20-ai-safety-deal-2027/",
+      "headline": "영국, G20에서 AI 안전 글로벌 협정 추진 — 목표는 2027",
+      "start_seconds": 93.89,
+      "end_seconds": 113.01
+    },
+    {
+      "index": 5,
+      "article_id": "929da8e2e5084590",
+      "slug": "giga-energy-465m-funding-929d",
+      "url": "https://www.symbolika.ai/ai/giga-energy-465m-funding-929d/",
+      "headline": "AI 데이터센터 기가에너지, 4억6,500만 달러 조달 — 9개월 턴키 노린다",
+      "start_seconds": 113.01,
+      "end_seconds": 138.88
+    },
+    {
+      "index": 6,
+      "article_id": "78d02821f1a04a5e",
+      "slug": "broadcom-toppan-ast-glass-substrate",
+      "url": "https://www.symbolika.ai/ai/broadcom-toppan-ast-glass-substrate/",
+      "headline": "Broadcom·토판 합작 AST, 유리기판 파일럿 라인 구축 — 삼성전기와 정면 대결",
+      "start_seconds": 138.88,
+      "end_seconds": 165.99
+    },
+    {
+      "index": 7,
+      "article_id": "f52d814e9d5243fb",
+      "slug": "samsung-agentic-ai-strategy",
+      "url": "https://www.symbolika.ai/ai/samsung-agentic-ai-strategy/",
+      "headline": "삼성전자, 16일 글로벌 전략회의서 에이전틱 AI로 반등 모색",
+      "start_seconds": 165.99,
+      "end_seconds": 188.14
+    }
+  ],
+  "outro_start_seconds": 188.14,
+  "script": "12월 14일 월요일, 심볼리카 오늘의 브리핑입니다. 오늘 꼭 알아야 할 AI 소식 일곱 가지를 전해 드립니다.\n\n첫 번째 소식입니다. 소프트뱅크, 데이터 센터 스타트업 SkyVault 매각. Alice 황 인연 우려가 이유. 소프트뱅크가 SkyVault를 9월 30일 인수한 뒤 수개월 내 창업진에 되파고 Stargate 연계 데이터 센터 사업도 철회했습니다. 방아쇠는 최고기술책임자의 Shanghai Longrui, Alice 황 인연이었습니다.\n\n두 번째 소식입니다. 오픈에이아이, 리만 가설 형식 증명 공개. Lean 외부 검증 통과, 명제 일치는 별개. 오픈에이아이가 이알에이치, abc, 샤누엘 추측 연구 12편과 Lean 형식 증명을 공개했고, 외부 독립 검증에서 정리 5개가 모두 통과했습니다. 단, 형식 명제와 논문 주장의 일치는 미검증 상태입니다.\n\n세 번째 소식입니다. 데이터브릭스, 70개 산업별 인터랙티브 레퍼런스 아키텍처 공개. 데이터브릭스가 70개 산업별 인터랙티브 레퍼런스 아키텍처 보드를 공개했습니다. 산업, 클라우드 선택에서 지역별 제품 가용성, 출시 단계 확인에서 편집 가능한 아키텍처 내보내기까지 한 흐름입니다.\n\n네 번째 소식입니다. 영국, 지20에서 에이아이 안전 글로벌 협정 추진. 목표는 2027. 영국이 마이애미 지20에서 에이아이를 핵심 의제로 올리고 2027년 글로벌 에이아이 안전 협정 체결을 추진합니다.\n\n다섯 번째 소식입니다. 에이아이 데이터센터 기가에너지, 4억6,500만 달러 조달. 9개월 턴키 노립니다. Giga Energy가 4억6,500만 달러를 조달하고 턴키 에이아이 데이터센터를 최단 9개월에 납품하는 수직 통합 모델을 밀었습니다. 전력 장비 자체 제조와 확보된 부지가 차별점입니다.\n\n여섯 번째 소식입니다. 브로드컴, 토판 합작 에이에스티, 유리기판 파일럿 라인 구축. 삼성전기와 정면 대결. 브로드컵, Toppan 합작 에이에스티가 싱가포르에 월 1만5000장 규모 유리기판 파일럿 라인을 내년 구축, 가동합니다. 삼성전기와 핵심 공급사 지위 경쟁이 시작됩니다.\n\n마지막 소식입니다. 삼성전자, 16일 글로벌 전략회의서 에이전틱 에이아이로 반등 모색. 삼성전자가 16일 글로벌 전략회의에서 에이전틱 에이아이를 내년 실적 반등의 축으로 삼고, 에이아이, 로봇, 반도체 전략을 일괄 재점검합니다.\n\n지금까지 심볼리카 오늘의 브리핑이었습니다. 이 브리핑은 AI 음성으로 읽어 드렸습니다. 자세한 내용은 앱에서 기사를 눌러 확인해 보세요."
+}
